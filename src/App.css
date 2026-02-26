@@ -1,0 +1,100 @@
+/* Simple calculator styles - no fancy background */
+
+/* Center the calculator without adding a custom page background */
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+/* Calculator shell */
+.app {
+  max-width: 320px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.25rem 1rem 1rem;
+  border-radius: 12px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.04);
+  color: #111827;
+}
+
+.title {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Display area */
+.display {
+  margin-bottom: 1.1rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+  font-family: 'SF Mono', ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+}
+
+.display-message {
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  color: #6b7280;
+  text-transform: uppercase;
+}
+
+.display-input {
+  margin-top: 0.3rem;
+  min-height: 1.6rem;
+  font-size: 1.1rem;
+  letter-spacing: 0.24em;
+  color: #111827;
+}
+
+/* Keypad layout */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(5, 1fr);
+  gap: 0.5rem;
+}
+
+/* Base key styling */
+.key {
+  border-radius: 8px;
+  border: 1px solid #d4d4d4;
+  padding: 0.65rem 0.4rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #f9fafb;
+  color: #111827;
+  cursor: pointer;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out,
+    color 120ms ease-out;
+}
+
+.key-digit {
+  background-color: #ffffff;
+}
+
+.key-control {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background-color: #e5e7eb;
+}
+
+.key:hover {
+  background-color: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.key:active {
+  background-color: #d4d4d4;
+}
